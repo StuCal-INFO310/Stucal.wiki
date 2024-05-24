@@ -1,6 +1,6 @@
 <br />
 <p align="center">
-    <img src="https://github.com/StuCal-INFO310/stucal/blob/main/_docs/readme_imgs/logo_white.png" alt="Logo" style="width: 60%">
+    <img src="frontend/public/images/Stucal Blue.png" alt="Logo" style="width: 60%">
     <!-- <h1 align="center"> StuCal</h1> -->
     <h6 align="center">March 2024 - June 2024</h6>
 
