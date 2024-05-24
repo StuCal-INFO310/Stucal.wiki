@@ -13,7 +13,7 @@ ___
 
 # Accessing StuCal 
 
-1. Simply access the StuCal website via our Github Pages URL here: [https://stucal-info310.github.io/stucal/frontend/src/index.html](https://stucal-info310.github.io/stucal/frontend/src/index.html)
+1. Simply access the StuCal website via our Github Pages URL here: [https://stucal-info310.github.io/Stucal/frontend/src/index.html](https://stucal-info310.github.io/Stucal/frontend/src/index.html)
 
 
 
